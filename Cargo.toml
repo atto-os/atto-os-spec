@@ -1,0 +1,8 @@
+[package]
+name = "attos-spec"
+version = "0.1.0"
+edition = "2021"
+description = "AttoOS foundation-v1 contract encoded as data: event-order validator and receipt classes"
+license = "MIT"
+
+[dependencies]
